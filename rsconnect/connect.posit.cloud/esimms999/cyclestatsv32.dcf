@@ -1,0 +1,13 @@
+name: cyclestatsv32
+title: cyclestatsv3
+username: esimms999
+account: esimms999
+server: connect.posit.cloud
+hostUrl: https://api.connect.posit.cloud/v1
+appId: 01a272cd-fd56-9964-fa00-81308c393d4d
+appGuid:
+bundleId:
+url: https://connect.posit.cloud/esimms999/content/01a272cd-fd56-9964-fa00-81308c393d4d
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
