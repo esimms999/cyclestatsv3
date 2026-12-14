@@ -1,7 +1,7 @@
 {
   "lockfile_version": 1,
-  "os": "Ubuntu 24.04.5 LTS",
-  "r_version": "R version 4.6.1 (2026-06-24)",
+  "os": "Ubuntu 26.04.1 LTS",
+  "r_version": "R version 4.6.2 (2026-10-29)",
   "platform": "x86_64-pc-linux-gnu",
   "packages": [
     {
@@ -24,134 +24,134 @@
           "ref": "bsicons",
           "type": "Imports",
           "package": "bsicons",
-          "op": "",
-          "version": ""
+          "op": ">=",
+          "version": "0.1.2"
         },
         {
           "ref": "bslib",
           "type": "Imports",
           "package": "bslib",
-          "op": "",
-          "version": ""
+          "op": ">=",
+          "version": "0.12.0"
         },
         {
           "ref": "dplyr",
           "type": "Imports",
           "package": "dplyr",
-          "op": "",
-          "version": ""
+          "op": ">=",
+          "version": "1.2.1"
         },
         {
           "ref": "DT",
           "type": "Imports",
           "package": "DT",
-          "op": "",
-          "version": ""
+          "op": ">=",
+          "version": "0.34.0"
         },
         {
           "ref": "ggplot2",
           "type": "Imports",
           "package": "ggplot2",
-          "op": "",
-          "version": ""
+          "op": ">=",
+          "version": "4.0.5"
         },
         {
           "ref": "golem",
           "type": "Imports",
           "package": "golem",
           "op": ">=",
-          "version": "0.4.0"
+          "version": "1.0.1"
         },
         {
           "ref": "markdown",
           "type": "Imports",
           "package": "markdown",
-          "op": "",
-          "version": ""
+          "op": ">=",
+          "version": "2.1"
         },
         {
           "ref": "plotly",
           "type": "Imports",
           "package": "plotly",
-          "op": "",
-          "version": ""
+          "op": ">=",
+          "version": "4.12.1"
         },
         {
           "ref": "shiny",
           "type": "Imports",
           "package": "shiny",
-          "op": "",
-          "version": ""
+          "op": ">=",
+          "version": "1.16.0"
         },
         {
           "ref": "shinyjs",
           "type": "Imports",
           "package": "shinyjs",
-          "op": "",
-          "version": ""
+          "op": ">=",
+          "version": "2.1.1"
         },
         {
           "ref": "httr2",
           "type": "Suggests",
           "package": "httr2",
-          "op": "",
-          "version": ""
+          "op": ">=",
+          "version": "1.3.0"
         },
         {
           "ref": "knitr",
           "type": "Suggests",
           "package": "knitr",
-          "op": "",
-          "version": ""
+          "op": ">=",
+          "version": "1.52"
         },
         {
           "ref": "lintr",
           "type": "Suggests",
           "package": "lintr",
-          "op": "",
-          "version": ""
+          "op": ">=",
+          "version": "3.4.0"
         },
         {
           "ref": "lubridate",
           "type": "Suggests",
           "package": "lubridate",
-          "op": "",
-          "version": ""
+          "op": ">=",
+          "version": "1.9.5"
         },
         {
           "ref": "purrr",
           "type": "Suggests",
           "package": "purrr",
-          "op": "",
-          "version": ""
+          "op": ">=",
+          "version": "1.2.2"
         },
         {
           "ref": "rmarkdown",
           "type": "Suggests",
           "package": "rmarkdown",
-          "op": "",
-          "version": ""
+          "op": ">=",
+          "version": "2.32"
         },
         {
           "ref": "stringr",
           "type": "Suggests",
           "package": "stringr",
-          "op": "",
-          "version": ""
+          "op": ">=",
+          "version": "1.6.0"
         },
         {
           "ref": "styler",
           "type": "Suggests",
           "package": "styler",
-          "op": "",
-          "version": ""
+          "op": ">=",
+          "version": "1.11.0"
         },
         {
           "ref": "testthat",
           "type": "Suggests",
           "package": "testthat",
           "op": ">=",
-          "version": "3.0.0"
+          "version": "3.3.2"
         }
       ],
       "vignettes": false,
@@ -165,1562 +165,9 @@
       "rversion": "*",
       "directpkg": true,
       "license": "MIT + file LICENSE",
-      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "dep_types": ["Depends", "Imports", "LinkingTo", "Suggests"],
       "params": [],
       "install_args": [],
-      "sysreqs": "",
-      "sysreqs_packages": {}
-    },
-    {
-      "ref": "attempt",
-      "package": "attempt",
-      "version": "0.3.1",
-      "type": "standard",
-      "direct": false,
-      "binary": true,
-      "dependencies": ["rlang"],
-      "deps": [
-        {
-          "ref": "curl",
-          "type": "suggests",
-          "package": "curl",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "knitr",
-          "type": "suggests",
-          "package": "knitr",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "rlang",
-          "type": "imports",
-          "package": "rlang",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "rmarkdown",
-          "type": "suggests",
-          "package": "rmarkdown",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "testthat",
-          "type": "suggests",
-          "package": "testthat",
-          "op": "",
-          "version": ""
-        }
-      ],
-      "vignettes": false,
-      "needscompilation": false,
-      "metadata": {
-        "RemoteType": "standard",
-        "RemotePkgRef": "attempt",
-        "RemoteRef": "attempt",
-        "RemoteRepos": "https://p3m.dev/cran/__linux__/noble/latest",
-        "RemotePkgPlatform": "x86_64-pc-linux-gnu-ubuntu-24.04",
-        "RemoteSha": "0.3.1"
-      },
-      "sources": ["https://p3m.dev/cran/__linux__/noble/latest/src/contrib/attempt_0.3.1.tar.gz"],
-      "target": "src/contrib/x86_64-pc-linux-gnu-ubuntu-24.04/4.6/attempt_0.3.1.tar.gz",
-      "platform": "x86_64-pc-linux-gnu-ubuntu-24.04",
-      "rversion": "4.6",
-      "directpkg": false,
-      "license": "MIT + file LICENSE",
-      "dep_types": ["Depends", "Imports", "LinkingTo"],
-      "params": [],
-      "install_args": [],
-      "repotype": "cran",
-      "sysreqs": "",
-      "sysreqs_packages": {}
-    },
-    {
-      "ref": "bsicons",
-      "package": "bsicons",
-      "version": "0.1.2",
-      "type": "standard",
-      "direct": false,
-      "binary": true,
-      "dependencies": ["cli", "htmltools", "rlang"],
-      "deps": [
-        {
-          "ref": "bslib",
-          "type": "suggests",
-          "package": "bslib",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "cli",
-          "type": "imports",
-          "package": "cli",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "htmltools",
-          "type": "imports",
-          "package": "htmltools",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "processx",
-          "type": "suggests",
-          "package": "processx",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "R",
-          "type": "depends",
-          "package": "R",
-          "op": ">=",
-          "version": "2.10"
-        },
-        {
-          "ref": "rlang",
-          "type": "imports",
-          "package": "rlang",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "testthat",
-          "type": "suggests",
-          "package": "testthat",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "utils",
-          "type": "imports",
-          "package": "utils",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "webshot2",
-          "type": "suggests",
-          "package": "webshot2",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "withr",
-          "type": "suggests",
-          "package": "withr",
-          "op": "",
-          "version": ""
-        }
-      ],
-      "vignettes": false,
-      "needscompilation": false,
-      "metadata": {
-        "RemoteType": "standard",
-        "RemotePkgRef": "bsicons",
-        "RemoteRef": "bsicons",
-        "RemoteRepos": "https://p3m.dev/cran/__linux__/noble/latest",
-        "RemotePkgPlatform": "x86_64-pc-linux-gnu-ubuntu-24.04",
-        "RemoteSha": "0.1.2"
-      },
-      "sources": ["https://p3m.dev/cran/__linux__/noble/latest/src/contrib/bsicons_0.1.2.tar.gz"],
-      "target": "src/contrib/x86_64-pc-linux-gnu-ubuntu-24.04/4.6/bsicons_0.1.2.tar.gz",
-      "platform": "x86_64-pc-linux-gnu-ubuntu-24.04",
-      "rversion": "4.6",
-      "directpkg": false,
-      "license": "MIT + file LICENSE",
-      "dep_types": ["Depends", "Imports", "LinkingTo"],
-      "params": [],
-      "install_args": [],
-      "repotype": "cran",
-      "sysreqs": "",
-      "sysreqs_packages": {}
-    },
-    {
-      "ref": "config",
-      "package": "config",
-      "version": "0.3.2",
-      "type": "standard",
-      "direct": false,
-      "binary": true,
-      "dependencies": ["yaml"],
-      "deps": [
-        {
-          "ref": "covr",
-          "type": "suggests",
-          "package": "covr",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "knitr",
-          "type": "suggests",
-          "package": "knitr",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "rmarkdown",
-          "type": "suggests",
-          "package": "rmarkdown",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "spelling",
-          "type": "suggests",
-          "package": "spelling",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "testthat",
-          "type": "suggests",
-          "package": "testthat",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "withr",
-          "type": "suggests",
-          "package": "withr",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "yaml",
-          "type": "imports",
-          "package": "yaml",
-          "op": ">=",
-          "version": "2.1.19"
-        }
-      ],
-      "vignettes": false,
-      "needscompilation": false,
-      "metadata": {
-        "RemoteType": "standard",
-        "RemotePkgRef": "config",
-        "RemoteRef": "config",
-        "RemoteRepos": "https://p3m.dev/cran/__linux__/noble/latest",
-        "RemotePkgPlatform": "x86_64-pc-linux-gnu-ubuntu-24.04",
-        "RemoteSha": "0.3.2"
-      },
-      "sources": ["https://p3m.dev/cran/__linux__/noble/latest/src/contrib/config_0.3.2.tar.gz"],
-      "target": "src/contrib/x86_64-pc-linux-gnu-ubuntu-24.04/4.6/config_0.3.2.tar.gz",
-      "platform": "x86_64-pc-linux-gnu-ubuntu-24.04",
-      "rversion": "4.6",
-      "directpkg": false,
-      "license": "GPL-3",
-      "dep_types": ["Depends", "Imports", "LinkingTo"],
-      "params": [],
-      "install_args": [],
-      "repotype": "cran",
-      "sysreqs": "",
-      "sysreqs_packages": {}
-    },
-    {
-      "ref": "crosstalk",
-      "package": "crosstalk",
-      "version": "1.2.2",
-      "type": "standard",
-      "direct": false,
-      "binary": true,
-      "dependencies": ["htmltools", "jsonlite", "lazyeval", "R6"],
-      "deps": [
-        {
-          "ref": "bslib",
-          "type": "suggests",
-          "package": "bslib",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "ggplot2",
-          "type": "suggests",
-          "package": "ggplot2",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "htmltools",
-          "type": "imports",
-          "package": "htmltools",
-          "op": ">=",
-          "version": "0.3.6"
-        },
-        {
-          "ref": "jsonlite",
-          "type": "imports",
-          "package": "jsonlite",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "lazyeval",
-          "type": "imports",
-          "package": "lazyeval",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "R6",
-          "type": "imports",
-          "package": "R6",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "sass",
-          "type": "suggests",
-          "package": "sass",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "shiny",
-          "type": "suggests",
-          "package": "shiny",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "testthat",
-          "type": "suggests",
-          "package": "testthat",
-          "op": ">=",
-          "version": "2.1.0"
-        }
-      ],
-      "vignettes": false,
-      "needscompilation": false,
-      "metadata": {
-        "RemoteType": "standard",
-        "RemotePkgRef": "crosstalk",
-        "RemoteRef": "crosstalk",
-        "RemoteRepos": "https://p3m.dev/cran/__linux__/noble/latest",
-        "RemotePkgPlatform": "x86_64-pc-linux-gnu-ubuntu-24.04",
-        "RemoteSha": "1.2.2"
-      },
-      "sources": ["https://p3m.dev/cran/__linux__/noble/latest/src/contrib/crosstalk_1.2.2.tar.gz"],
-      "target": "src/contrib/x86_64-pc-linux-gnu-ubuntu-24.04/4.6/crosstalk_1.2.2.tar.gz",
-      "platform": "x86_64-pc-linux-gnu-ubuntu-24.04",
-      "rversion": "4.6",
-      "directpkg": false,
-      "license": "MIT + file LICENSE",
-      "dep_types": ["Depends", "Imports", "LinkingTo"],
-      "params": [],
-      "install_args": [],
-      "repotype": "cran",
-      "sysreqs": "",
-      "sysreqs_packages": {}
-    },
-    {
-      "ref": "DT",
-      "package": "DT",
-      "version": "0.34.0",
-      "type": "standard",
-      "direct": false,
-      "binary": true,
-      "dependencies": ["crosstalk", "htmltools", "htmlwidgets", "jquerylib", "jsonlite", "magrittr", "promises"],
-      "deps": [
-        {
-          "ref": "bslib",
-          "type": "suggests",
-          "package": "bslib",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "crosstalk",
-          "type": "imports",
-          "package": "crosstalk",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "future",
-          "type": "suggests",
-          "package": "future",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "htmltools",
-          "type": "imports",
-          "package": "htmltools",
-          "op": ">=",
-          "version": "0.3.6"
-        },
-        {
-          "ref": "htmlwidgets",
-          "type": "imports",
-          "package": "htmlwidgets",
-          "op": ">=",
-          "version": "1.3"
-        },
-        {
-          "ref": "httpuv",
-          "type": "suggests",
-          "package": "httpuv",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "jquerylib",
-          "type": "imports",
-          "package": "jquerylib",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "jsonlite",
-          "type": "imports",
-          "package": "jsonlite",
-          "op": ">=",
-          "version": "0.9.16"
-        },
-        {
-          "ref": "knitr",
-          "type": "suggests",
-          "package": "knitr",
-          "op": ">=",
-          "version": "1.8"
-        },
-        {
-          "ref": "magrittr",
-          "type": "imports",
-          "package": "magrittr",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "promises",
-          "type": "imports",
-          "package": "promises",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "rmarkdown",
-          "type": "suggests",
-          "package": "rmarkdown",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "shiny",
-          "type": "suggests",
-          "package": "shiny",
-          "op": ">=",
-          "version": "1.6"
-        },
-        {
-          "ref": "testit",
-          "type": "suggests",
-          "package": "testit",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "tibble",
-          "type": "suggests",
-          "package": "tibble",
-          "op": "",
-          "version": ""
-        }
-      ],
-      "vignettes": false,
-      "needscompilation": false,
-      "metadata": {
-        "RemoteType": "standard",
-        "RemotePkgRef": "DT",
-        "RemoteRef": "DT",
-        "RemoteRepos": "https://p3m.dev/cran/__linux__/noble/latest",
-        "RemotePkgPlatform": "x86_64-pc-linux-gnu-ubuntu-24.04",
-        "RemoteSha": "0.34.0"
-      },
-      "sources": ["https://p3m.dev/cran/__linux__/noble/latest/src/contrib/DT_0.34.0.tar.gz"],
-      "target": "src/contrib/x86_64-pc-linux-gnu-ubuntu-24.04/4.6/DT_0.34.0.tar.gz",
-      "platform": "x86_64-pc-linux-gnu-ubuntu-24.04",
-      "rversion": "4.6",
-      "directpkg": false,
-      "license": "MIT + file LICENSE",
-      "dep_types": ["Depends", "Imports", "LinkingTo"],
-      "params": [],
-      "install_args": [],
-      "repotype": "cran",
-      "sysreqs": "",
-      "sysreqs_packages": {}
-    },
-    {
-      "ref": "golem",
-      "package": "golem",
-      "version": "1.0.1",
-      "type": "standard",
-      "direct": false,
-      "binary": true,
-      "dependencies": ["attempt", "codetools", "config", "htmltools", "rlang", "shiny", "yaml"],
-      "deps": [
-        {
-          "ref": "attachment",
-          "type": "suggests",
-          "package": "attachment",
-          "op": ">=",
-          "version": "0.3.2"
-        },
-        {
-          "ref": "attempt",
-          "type": "imports",
-          "package": "attempt",
-          "op": ">=",
-          "version": "0.3.0"
-        },
-        {
-          "ref": "callr",
-          "type": "suggests",
-          "package": "callr",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "cli",
-          "type": "suggests",
-          "package": "cli",
-          "op": ">=",
-          "version": "2.0.0"
-        },
-        {
-          "ref": "codetools",
-          "type": "imports",
-          "package": "codetools",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "config",
-          "type": "imports",
-          "package": "config",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "covr",
-          "type": "suggests",
-          "package": "covr",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "desc",
-          "type": "suggests",
-          "package": "desc",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "devtools",
-          "type": "suggests",
-          "package": "devtools",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "dockerfiler",
-          "type": "suggests",
-          "package": "dockerfiler",
-          "op": ">=",
-          "version": "0.2.5"
-        },
-        {
-          "ref": "fs",
-          "type": "suggests",
-          "package": "fs",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "htmltools",
-          "type": "imports",
-          "package": "htmltools",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "httpuv",
-          "type": "suggests",
-          "package": "httpuv",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "knitr",
-          "type": "suggests",
-          "package": "knitr",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "lifecycle",
-          "type": "suggests",
-          "package": "lifecycle",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "mockery",
-          "type": "suggests",
-          "package": "mockery",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "pkgbuild",
-          "type": "suggests",
-          "package": "pkgbuild",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "pkgdown",
-          "type": "suggests",
-          "package": "pkgdown",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "pkgload",
-          "type": "suggests",
-          "package": "pkgload",
-          "op": ">=",
-          "version": "1.3.0"
-        },
-        {
-          "ref": "processx",
-          "type": "suggests",
-          "package": "processx",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "purrr",
-          "type": "suggests",
-          "package": "purrr",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "R",
-          "type": "depends",
-          "package": "R",
-          "op": ">=",
-          "version": "3.5.0"
-        },
-        {
-          "ref": "rcmdcheck",
-          "type": "suggests",
-          "package": "rcmdcheck",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "remotes",
-          "type": "suggests",
-          "package": "remotes",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "renv",
-          "type": "suggests",
-          "package": "renv",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "rlang",
-          "type": "imports",
-          "package": "rlang",
-          "op": ">=",
-          "version": "1.0.0"
-        },
-        {
-          "ref": "rmarkdown",
-          "type": "suggests",
-          "package": "rmarkdown",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "roxygen2",
-          "type": "suggests",
-          "package": "roxygen2",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "rsconnect",
-          "type": "suggests",
-          "package": "rsconnect",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "rstudioapi",
-          "type": "suggests",
-          "package": "rstudioapi",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "sass",
-          "type": "suggests",
-          "package": "sass",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "shiny",
-          "type": "imports",
-          "package": "shiny",
-          "op": ">=",
-          "version": "1.5.0"
-        },
-        {
-          "ref": "spelling",
-          "type": "suggests",
-          "package": "spelling",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "stringr",
-          "type": "suggests",
-          "package": "stringr",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "testthat",
-          "type": "suggests",
-          "package": "testthat",
-          "op": ">=",
-          "version": "3.0.0"
-        },
-        {
-          "ref": "tools",
-          "type": "suggests",
-          "package": "tools",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "usethis",
-          "type": "suggests",
-          "package": "usethis",
-          "op": ">=",
-          "version": "1.6.0"
-        },
-        {
-          "ref": "utils",
-          "type": "imports",
-          "package": "utils",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "withr",
-          "type": "suggests",
-          "package": "withr",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "yaml",
-          "type": "imports",
-          "package": "yaml",
-          "op": "",
-          "version": ""
-        }
-      ],
-      "vignettes": false,
-      "needscompilation": false,
-      "metadata": {
-        "RemoteType": "standard",
-        "RemotePkgRef": "golem",
-        "RemoteRef": "golem",
-        "RemoteRepos": "https://p3m.dev/cran/__linux__/noble/latest",
-        "RemotePkgPlatform": "x86_64-pc-linux-gnu-ubuntu-24.04",
-        "RemoteSha": "1.0.1"
-      },
-      "sources": ["https://p3m.dev/cran/__linux__/noble/latest/src/contrib/golem_1.0.1.tar.gz"],
-      "target": "src/contrib/x86_64-pc-linux-gnu-ubuntu-24.04/4.6/golem_1.0.1.tar.gz",
-      "platform": "x86_64-pc-linux-gnu-ubuntu-24.04",
-      "rversion": "4.6",
-      "directpkg": false,
-      "license": "MIT + file LICENSE",
-      "dep_types": ["Depends", "Imports", "LinkingTo"],
-      "params": [],
-      "install_args": [],
-      "repotype": "cran",
-      "sysreqs": "",
-      "sysreqs_packages": {}
-    },
-    {
-      "ref": "lazyeval",
-      "package": "lazyeval",
-      "version": "0.2.3",
-      "type": "standard",
-      "direct": false,
-      "binary": true,
-      "dependencies": ["rlang"],
-      "deps": [
-        {
-          "ref": "covr",
-          "type": "suggests",
-          "package": "covr",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "knitr",
-          "type": "suggests",
-          "package": "knitr",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "R",
-          "type": "depends",
-          "package": "R",
-          "op": ">=",
-          "version": "3.1.0"
-        },
-        {
-          "ref": "rlang",
-          "type": "imports",
-          "package": "rlang",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "rmarkdown",
-          "type": "suggests",
-          "package": "rmarkdown",
-          "op": ">=",
-          "version": "0.2.65"
-        },
-        {
-          "ref": "testthat",
-          "type": "suggests",
-          "package": "testthat",
-          "op": "",
-          "version": ""
-        }
-      ],
-      "vignettes": false,
-      "needscompilation": false,
-      "metadata": {
-        "RemoteType": "standard",
-        "RemotePkgRef": "lazyeval",
-        "RemoteRef": "lazyeval",
-        "RemoteRepos": "https://p3m.dev/cran/__linux__/noble/latest",
-        "RemotePkgPlatform": "x86_64-pc-linux-gnu-ubuntu-24.04",
-        "RemoteSha": "0.2.3"
-      },
-      "sources": ["https://p3m.dev/cran/__linux__/noble/latest/src/contrib/lazyeval_0.2.3.tar.gz"],
-      "target": "src/contrib/x86_64-pc-linux-gnu-ubuntu-24.04/4.6/lazyeval_0.2.3.tar.gz",
-      "platform": "x86_64-pc-linux-gnu-ubuntu-24.04",
-      "rversion": "4.6",
-      "directpkg": false,
-      "license": "GPL-3",
-      "dep_types": ["Depends", "Imports", "LinkingTo"],
-      "params": [],
-      "install_args": [],
-      "repotype": "cran",
-      "sysreqs": "",
-      "sysreqs_packages": {}
-    },
-    {
-      "ref": "litedown",
-      "package": "litedown",
-      "version": "0.11",
-      "type": "standard",
-      "direct": false,
-      "binary": true,
-      "dependencies": ["commonmark", "xfun"],
-      "deps": [
-        {
-          "ref": "commonmark",
-          "type": "imports",
-          "package": "commonmark",
-          "op": ">=",
-          "version": "2.0.0"
-        },
-        {
-          "ref": "R",
-          "type": "depends",
-          "package": "R",
-          "op": ">=",
-          "version": "3.2.0"
-        },
-        {
-          "ref": "rbibutils",
-          "type": "suggests",
-          "package": "rbibutils",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "rstudioapi",
-          "type": "suggests",
-          "package": "rstudioapi",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "testit",
-          "type": "suggests",
-          "package": "testit",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "tinyimg",
-          "type": "suggests",
-          "package": "tinyimg",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "tinytex",
-          "type": "suggests",
-          "package": "tinytex",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "utils",
-          "type": "imports",
-          "package": "utils",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "xfun",
-          "type": "imports",
-          "package": "xfun",
-          "op": ">=",
-          "version": "0.55"
-        }
-      ],
-      "vignettes": false,
-      "needscompilation": false,
-      "metadata": {
-        "RemoteType": "standard",
-        "RemotePkgRef": "litedown",
-        "RemoteRef": "litedown",
-        "RemoteRepos": "https://p3m.dev/cran/__linux__/noble/latest",
-        "RemotePkgPlatform": "x86_64-pc-linux-gnu-ubuntu-24.04",
-        "RemoteSha": "0.11"
-      },
-      "sources": ["https://p3m.dev/cran/__linux__/noble/latest/src/contrib/litedown_0.11.tar.gz"],
-      "target": "src/contrib/x86_64-pc-linux-gnu-ubuntu-24.04/4.6/litedown_0.11.tar.gz",
-      "platform": "x86_64-pc-linux-gnu-ubuntu-24.04",
-      "rversion": "4.6",
-      "directpkg": false,
-      "license": "MIT + file LICENSE",
-      "dep_types": ["Depends", "Imports", "LinkingTo"],
-      "params": [],
-      "install_args": [],
-      "repotype": "cran",
-      "sysreqs": "",
-      "sysreqs_packages": {}
-    },
-    {
-      "ref": "markdown",
-      "package": "markdown",
-      "version": "2.0",
-      "type": "standard",
-      "direct": false,
-      "binary": true,
-      "dependencies": ["litedown", "xfun"],
-      "deps": [
-        {
-          "ref": "knitr",
-          "type": "suggests",
-          "package": "knitr",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "litedown",
-          "type": "imports",
-          "package": "litedown",
-          "op": ">=",
-          "version": "0.6"
-        },
-        {
-          "ref": "R",
-          "type": "depends",
-          "package": "R",
-          "op": ">=",
-          "version": "2.11.1"
-        },
-        {
-          "ref": "RCurl",
-          "type": "suggests",
-          "package": "RCurl",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "rmarkdown",
-          "type": "suggests",
-          "package": "rmarkdown",
-          "op": ">=",
-          "version": "2.18"
-        },
-        {
-          "ref": "utils",
-          "type": "imports",
-          "package": "utils",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "xfun",
-          "type": "imports",
-          "package": "xfun",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "yaml",
-          "type": "suggests",
-          "package": "yaml",
-          "op": "",
-          "version": ""
-        }
-      ],
-      "vignettes": false,
-      "needscompilation": false,
-      "metadata": {
-        "RemoteType": "standard",
-        "RemotePkgRef": "markdown",
-        "RemoteRef": "markdown",
-        "RemoteRepos": "https://p3m.dev/cran/__linux__/noble/latest",
-        "RemotePkgPlatform": "x86_64-pc-linux-gnu-ubuntu-24.04",
-        "RemoteSha": "2.0"
-      },
-      "sources": ["https://p3m.dev/cran/__linux__/noble/latest/src/contrib/markdown_2.0.tar.gz"],
-      "target": "src/contrib/x86_64-pc-linux-gnu-ubuntu-24.04/4.6/markdown_2.0.tar.gz",
-      "platform": "x86_64-pc-linux-gnu-ubuntu-24.04",
-      "rversion": "4.6",
-      "directpkg": false,
-      "license": "MIT + file LICENSE",
-      "dep_types": ["Depends", "Imports", "LinkingTo"],
-      "params": [],
-      "install_args": [],
-      "repotype": "cran",
-      "sysreqs": "",
-      "sysreqs_packages": {}
-    },
-    {
-      "ref": "plotly",
-      "package": "plotly",
-      "version": "4.12.1",
-      "type": "standard",
-      "direct": false,
-      "binary": true,
-      "dependencies": ["base64enc", "crosstalk", "data.table", "digest", "dplyr", "ggplot2", "htmltools", "htmlwidgets", "httr", "jsonlite", "magrittr", "promises", "purrr", "RColorBrewer", "rlang", "scales", "tibble", "tidyr", "vctrs", "viridisLite"],
-      "deps": [
-        {
-          "ref": "base64enc",
-          "type": "imports",
-          "package": "base64enc",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "broom",
-          "type": "suggests",
-          "package": "broom",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "Cairo",
-          "type": "suggests",
-          "package": "Cairo",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "crosstalk",
-          "type": "imports",
-          "package": "crosstalk",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "curl",
-          "type": "suggests",
-          "package": "curl",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "data.table",
-          "type": "imports",
-          "package": "data.table",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "dendextend",
-          "type": "suggests",
-          "package": "dendextend",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "digest",
-          "type": "imports",
-          "package": "digest",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "dplyr",
-          "type": "imports",
-          "package": "dplyr",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "forcats",
-          "type": "suggests",
-          "package": "forcats",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "ggalluvial",
-          "type": "suggests",
-          "package": "ggalluvial",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "GGally",
-          "type": "suggests",
-          "package": "GGally",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "ggplot2",
-          "type": "depends",
-          "package": "ggplot2",
-          "op": ">=",
-          "version": "3.0.0"
-        },
-        {
-          "ref": "ggridges",
-          "type": "suggests",
-          "package": "ggridges",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "ggthemes",
-          "type": "suggests",
-          "package": "ggthemes",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "hexbin",
-          "type": "suggests",
-          "package": "hexbin",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "htmltools",
-          "type": "imports",
-          "package": "htmltools",
-          "op": ">=",
-          "version": "0.3.6"
-        },
-        {
-          "ref": "htmlwidgets",
-          "type": "imports",
-          "package": "htmlwidgets",
-          "op": ">=",
-          "version": "1.5.2.9001"
-        },
-        {
-          "ref": "httr",
-          "type": "imports",
-          "package": "httr",
-          "op": ">=",
-          "version": "1.3.0"
-        },
-        {
-          "ref": "IRdisplay",
-          "type": "suggests",
-          "package": "IRdisplay",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "jsonlite",
-          "type": "imports",
-          "package": "jsonlite",
-          "op": ">=",
-          "version": "1.6"
-        },
-        {
-          "ref": "knitr",
-          "type": "suggests",
-          "package": "knitr",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "listviewer",
-          "type": "suggests",
-          "package": "listviewer",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "magrittr",
-          "type": "imports",
-          "package": "magrittr",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "maps",
-          "type": "suggests",
-          "package": "maps",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "MASS",
-          "type": "suggests",
-          "package": "MASS",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "palmerpenguins",
-          "type": "suggests",
-          "package": "palmerpenguins",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "plotlyGeoAssets",
-          "type": "suggests",
-          "package": "plotlyGeoAssets",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "png",
-          "type": "suggests",
-          "package": "png",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "processx",
-          "type": "suggests",
-          "package": "processx",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "promises",
-          "type": "imports",
-          "package": "promises",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "purrr",
-          "type": "imports",
-          "package": "purrr",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "R",
-          "type": "depends",
-          "package": "R",
-          "op": ">=",
-          "version": "3.5.0"
-        },
-        {
-          "ref": "RColorBrewer",
-          "type": "imports",
-          "package": "RColorBrewer",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "reticulate",
-          "type": "suggests",
-          "package": "reticulate",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "rlang",
-          "type": "imports",
-          "package": "rlang",
-          "op": ">=",
-          "version": "1.0.0"
-        },
-        {
-          "ref": "rmarkdown",
-          "type": "suggests",
-          "package": "rmarkdown",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "rsvg",
-          "type": "suggests",
-          "package": "rsvg",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "rversions",
-          "type": "suggests",
-          "package": "rversions",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "scales",
-          "type": "imports",
-          "package": "scales",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "sf",
-          "type": "suggests",
-          "package": "sf",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "shiny",
-          "type": "suggests",
-          "package": "shiny",
-          "op": ">=",
-          "version": "1.1.0"
-        },
-        {
-          "ref": "shinytest2",
-          "type": "suggests",
-          "package": "shinytest2",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "testthat",
-          "type": "suggests",
-          "package": "testthat",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "tibble",
-          "type": "imports",
-          "package": "tibble",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "tidyr",
-          "type": "imports",
-          "package": "tidyr",
-          "op": ">=",
-          "version": "1.0.0"
-        },
-        {
-          "ref": "tools",
-          "type": "imports",
-          "package": "tools",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "vctrs",
-          "type": "imports",
-          "package": "vctrs",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "viridisLite",
-          "type": "imports",
-          "package": "viridisLite",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "webshot",
-          "type": "suggests",
-          "package": "webshot",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "withr",
-          "type": "suggests",
-          "package": "withr",
-          "op": "",
-          "version": ""
-        }
-      ],
-      "vignettes": false,
-      "needscompilation": false,
-      "metadata": {
-        "RemoteType": "standard",
-        "RemotePkgRef": "plotly",
-        "RemoteRef": "plotly",
-        "RemoteRepos": "https://p3m.dev/cran/__linux__/noble/latest",
-        "RemotePkgPlatform": "x86_64-pc-linux-gnu-ubuntu-24.04",
-        "RemoteSha": "4.12.1"
-      },
-      "sources": ["https://p3m.dev/cran/__linux__/noble/latest/src/contrib/plotly_4.12.1.tar.gz"],
-      "target": "src/contrib/x86_64-pc-linux-gnu-ubuntu-24.04/4.6/plotly_4.12.1.tar.gz",
-      "platform": "x86_64-pc-linux-gnu-ubuntu-24.04",
-      "rversion": "4.6",
-      "directpkg": false,
-      "license": "MIT + file LICENSE",
-      "dep_types": ["Depends", "Imports", "LinkingTo"],
-      "params": [],
-      "install_args": [],
-      "repotype": "cran",
-      "sysreqs": "",
-      "sysreqs_packages": {}
-    },
-    {
-      "ref": "shinyjs",
-      "package": "shinyjs",
-      "version": "2.1.1",
-      "type": "standard",
-      "direct": false,
-      "binary": true,
-      "dependencies": ["digest", "jsonlite", "shiny"],
-      "deps": [
-        {
-          "ref": "digest",
-          "type": "imports",
-          "package": "digest",
-          "op": ">=",
-          "version": "0.6.8"
-        },
-        {
-          "ref": "htmltools",
-          "type": "suggests",
-          "package": "htmltools",
-          "op": ">=",
-          "version": "0.2.9"
-        },
-        {
-          "ref": "jsonlite",
-          "type": "imports",
-          "package": "jsonlite",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "knitr",
-          "type": "suggests",
-          "package": "knitr",
-          "op": ">=",
-          "version": "1.7"
-        },
-        {
-          "ref": "R",
-          "type": "depends",
-          "package": "R",
-          "op": ">=",
-          "version": "3.1.0"
-        },
-        {
-          "ref": "rmarkdown",
-          "type": "suggests",
-          "package": "rmarkdown",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "shiny",
-          "type": "imports",
-          "package": "shiny",
-          "op": ">=",
-          "version": "1.0.0"
-        },
-        {
-          "ref": "shinyAce",
-          "type": "suggests",
-          "package": "shinyAce",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "shinydisconnect",
-          "type": "suggests",
-          "package": "shinydisconnect",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "testthat",
-          "type": "suggests",
-          "package": "testthat",
-          "op": ">=",
-          "version": "0.9.1"
-        }
-      ],
-      "vignettes": false,
-      "needscompilation": false,
-      "metadata": {
-        "RemoteType": "standard",
-        "RemotePkgRef": "shinyjs",
-        "RemoteRef": "shinyjs",
-        "RemoteRepos": "https://p3m.dev/cran/__linux__/noble/latest",
-        "RemotePkgPlatform": "x86_64-pc-linux-gnu-ubuntu-24.04",
-        "RemoteSha": "2.1.1"
-      },
-      "sources": ["https://p3m.dev/cran/__linux__/noble/latest/src/contrib/shinyjs_2.1.1.tar.gz"],
-      "target": "src/contrib/x86_64-pc-linux-gnu-ubuntu-24.04/4.6/shinyjs_2.1.1.tar.gz",
-      "platform": "x86_64-pc-linux-gnu-ubuntu-24.04",
-      "rversion": "4.6",
-      "directpkg": false,
-      "license": "MIT + file LICENSE",
-      "dep_types": ["Depends", "Imports", "LinkingTo"],
-      "params": [],
-      "install_args": [],
-      "repotype": "cran",
       "sysreqs": "",
       "sysreqs_packages": {}
     },
@@ -1753,7 +200,44 @@
       "target": "src/contrib/askpass_1.2.1.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:21:43 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:25:07 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/attempt",
+      "package": "attempt",
+      "version": "0.3.1",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["rlang"],
+      "deps": [
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/attempt",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "0.3.1"
+      },
+      "sources": [],
+      "target": "src/contrib/attempt_0.3.1.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; ; 2026-04-24 04:11:12 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -1790,9 +274,111 @@
       "target": "src/contrib/base64enc_0.1-6.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:21:30 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:24:37 UTC; unix",
       "directpkg": false,
       "license": "GPL-2 | GPL-3",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/brio",
+      "package": "brio",
+      "version": "1.1.5",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.6"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/brio",
+        "RemotePkgPlatform": "x86_64-pc-linux-gnu",
+        "RemoteSha": "1.1.5"
+      },
+      "sources": [],
+      "target": "src/contrib/brio_1.1.5.tar.gz",
+      "platform": "x86_64-pc-linux-gnu",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-04-24 04:10:10 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/bsicons",
+      "package": "bsicons",
+      "version": "0.1.2",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["cli", "htmltools", "rlang"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "2.10"
+        },
+        {
+          "ref": "cli",
+          "type": "imports",
+          "package": "cli",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "htmltools",
+          "type": "imports",
+          "package": "htmltools",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/bsicons",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "0.1.2"
+      },
+      "sources": [],
+      "target": "src/contrib/bsicons_0.1.2.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; ; 2026-04-25 01:22:13 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
       "params": [],
       "install_args": [],
@@ -1911,7 +497,7 @@
       "target": "src/contrib/bslib_0.12.0.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-08-12 20:23:52 UTC; unix",
+      "built": "R 4.6.0; ; 2026-08-12 20:27:26 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -1955,7 +541,72 @@
       "target": "src/contrib/cachem_1.1.0.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:21:49 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:25:08 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/callr",
+      "package": "callr",
+      "version": "3.8.0",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["otel", "processx", "R6"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.4"
+        },
+        {
+          "ref": "otel",
+          "type": "imports",
+          "package": "otel",
+          "op": ">=",
+          "version": "0.2.0"
+        },
+        {
+          "ref": "processx",
+          "type": "imports",
+          "package": "processx",
+          "op": ">=",
+          "version": "3.6.1"
+        },
+        {
+          "ref": "R6",
+          "type": "imports",
+          "package": "R6",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/callr",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "3.8.0"
+      },
+      "sources": [],
+      "target": "src/contrib/callr_3.8.0.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; ; 2026-08-12 20:25:19 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -1999,7 +650,7 @@
       "target": "src/contrib/cli_3.6.6.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:21:30 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:24:40 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -2028,7 +679,7 @@
       "target": "src/contrib/commonmark_2.0.0.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:21:31 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:24:39 UTC; unix",
       "directpkg": false,
       "license": "BSD_2_clause + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -2037,9 +688,155 @@
       "sysreqs_packages": {}
     },
     {
+      "ref": "installed::/usr/local/lib/R/site-library/config",
+      "package": "config",
+      "version": "0.3.2",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["yaml"],
+      "deps": [
+        {
+          "ref": "yaml",
+          "type": "imports",
+          "package": "yaml",
+          "op": ">=",
+          "version": "2.1.19"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/config",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "0.3.2"
+      },
+      "sources": [],
+      "target": "src/contrib/config_0.3.2.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; ; 2026-09-26 06:36:17 UTC; unix",
+      "directpkg": false,
+      "license": "GPL-3",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/crayon",
+      "package": "crayon",
+      "version": "1.5.3",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "grDevices",
+          "type": "imports",
+          "package": "grDevices",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/crayon",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.5.3"
+      },
+      "sources": [],
+      "target": "src/contrib/crayon_1.5.3.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; ; 2026-08-12 20:24:37 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/crosstalk",
+      "package": "crosstalk",
+      "version": "1.2.2",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["htmltools", "jsonlite", "lazyeval", "R6"],
+      "deps": [
+        {
+          "ref": "htmltools",
+          "type": "imports",
+          "package": "htmltools",
+          "op": ">=",
+          "version": "0.3.6"
+        },
+        {
+          "ref": "jsonlite",
+          "type": "imports",
+          "package": "jsonlite",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "lazyeval",
+          "type": "imports",
+          "package": "lazyeval",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "R6",
+          "type": "imports",
+          "package": "R6",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/crosstalk",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.2.2"
+      },
+      "sources": [],
+      "target": "src/contrib/crosstalk_1.2.2.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; ; 2026-08-12 20:25:32 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
       "ref": "installed::/usr/local/lib/R/site-library/curl",
       "package": "curl",
-      "version": "8.1.0",
+      "version": "8.3.0",
       "type": "installed",
       "direct": false,
       "binary": true,
@@ -2059,13 +856,13 @@
         "RemoteType": "installed",
         "RemotePkgRef": "installed::/usr/local/lib/R/site-library/curl",
         "RemotePkgPlatform": "x86_64-pc-linux-gnu",
-        "RemoteSha": "8.1.0"
+        "RemoteSha": "8.3.0"
       },
       "sources": [],
-      "target": "src/contrib/curl_8.1.0.tar.gz",
+      "target": "src/contrib/curl_8.3.0.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-10-15 04:19:08 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-12-12 03:29:45 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -2123,9 +920,139 @@
       "target": "src/contrib/data.table_1.18.6.1.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-25 04:30:51 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-25 04:32:28 UTC; unix",
       "directpkg": false,
       "license": "MPL-2.0 | file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/desc",
+      "package": "desc",
+      "version": "1.4.3",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["cli", "R6"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.4"
+        },
+        {
+          "ref": "cli",
+          "type": "imports",
+          "package": "cli",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "R6",
+          "type": "imports",
+          "package": "R6",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/desc",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.4.3"
+      },
+      "sources": [],
+      "target": "src/contrib/desc_1.4.3.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; ; 2026-04-24 04:10:49 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/diffobj",
+      "package": "diffobj",
+      "version": "0.3.10",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["crayon"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.1.0"
+        },
+        {
+          "ref": "crayon",
+          "type": "imports",
+          "package": "crayon",
+          "op": ">=",
+          "version": "1.3.2"
+        },
+        {
+          "ref": "tools",
+          "type": "imports",
+          "package": "tools",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/diffobj",
+        "RemotePkgPlatform": "x86_64-pc-linux-gnu",
+        "RemoteSha": "0.3.10"
+      },
+      "sources": [],
+      "target": "src/contrib/diffobj_0.3.10.tar.gz",
+      "platform": "x86_64-pc-linux-gnu",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-11-11 04:30:25 UTC; unix",
+      "directpkg": false,
+      "license": "GPL-2 | GPL-3",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
       "params": [],
       "install_args": [],
@@ -2167,7 +1094,7 @@
       "target": "src/contrib/digest_0.6.39.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:21:50 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:24:37 UTC; unix",
       "directpkg": false,
       "license": "GPL (>= 2)",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -2295,7 +1222,86 @@
       "target": "src/contrib/dplyr_1.2.1.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:22:54 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:27:01 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/DT",
+      "package": "DT",
+      "version": "0.34.0",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["crosstalk", "htmltools", "htmlwidgets", "jquerylib", "jsonlite", "magrittr", "promises"],
+      "deps": [
+        {
+          "ref": "crosstalk",
+          "type": "imports",
+          "package": "crosstalk",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "htmltools",
+          "type": "imports",
+          "package": "htmltools",
+          "op": ">=",
+          "version": "0.3.6"
+        },
+        {
+          "ref": "htmlwidgets",
+          "type": "imports",
+          "package": "htmlwidgets",
+          "op": ">=",
+          "version": "1.3"
+        },
+        {
+          "ref": "jquerylib",
+          "type": "imports",
+          "package": "jquerylib",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "jsonlite",
+          "type": "imports",
+          "package": "jsonlite",
+          "op": ">=",
+          "version": "0.9.16"
+        },
+        {
+          "ref": "magrittr",
+          "type": "imports",
+          "package": "magrittr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "promises",
+          "type": "imports",
+          "package": "promises",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/DT",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "0.34.0"
+      },
+      "sources": [],
+      "target": "src/contrib/DT_0.34.0.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; ; 2026-08-12 20:30:29 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -2332,7 +1338,7 @@
       "target": "src/contrib/evaluate_1.0.5.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-08-12 20:21:35 UTC; unix",
+      "built": "R 4.6.0; ; 2026-08-12 20:24:40 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -2361,7 +1367,7 @@
       "target": "src/contrib/farver_2.1.2.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:21:31 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:24:43 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -2390,7 +1396,7 @@
       "target": "src/contrib/fastmap_1.2.0.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:21:29 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:24:40 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -2441,7 +1447,7 @@
       "target": "src/contrib/fontawesome_0.5.3.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-08-12 20:22:14 UTC; unix",
+      "built": "R 4.6.0; ; 2026-08-12 20:25:29 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -2485,7 +1491,7 @@
       "target": "src/contrib/fs_2.1.0.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:21:37 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:24:47 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -2549,7 +1555,7 @@
       "target": "src/contrib/generics_0.1.4.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-08-12 20:21:31 UTC; unix",
+      "built": "R 4.6.0; ; 2026-08-12 20:24:37 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -2560,7 +1566,7 @@
     {
       "ref": "installed::/usr/local/lib/R/site-library/ggplot2",
       "package": "ggplot2",
-      "version": "4.0.3",
+      "version": "4.0.5",
       "type": "installed",
       "direct": false,
       "binary": true,
@@ -2664,13 +1670,13 @@
         "RemoteType": "installed",
         "RemotePkgRef": "installed::/usr/local/lib/R/site-library/ggplot2",
         "RemotePkgPlatform": "*",
-        "RemoteSha": "4.0.3"
+        "RemoteSha": "4.0.5"
       },
       "sources": [],
-      "target": "src/contrib/ggplot2_4.0.3.tar.gz",
+      "target": "src/contrib/ggplot2_4.0.5.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-08-12 20:22:35 UTC; unix",
+      "built": "R 4.6.0; ; 2026-12-04 03:51:21 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -2714,7 +1720,100 @@
       "target": "src/contrib/glue_1.8.1.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:21:35 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:24:39 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/golem",
+      "package": "golem",
+      "version": "1.0.1",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["attempt", "codetools", "config", "htmltools", "rlang", "shiny", "yaml"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.5.0"
+        },
+        {
+          "ref": "attempt",
+          "type": "imports",
+          "package": "attempt",
+          "op": ">=",
+          "version": "0.3.0"
+        },
+        {
+          "ref": "codetools",
+          "type": "imports",
+          "package": "codetools",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "config",
+          "type": "imports",
+          "package": "config",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "htmltools",
+          "type": "imports",
+          "package": "htmltools",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": ">=",
+          "version": "1.0.0"
+        },
+        {
+          "ref": "shiny",
+          "type": "imports",
+          "package": "shiny",
+          "op": ">=",
+          "version": "1.5.0"
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "yaml",
+          "type": "imports",
+          "package": "yaml",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/golem",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.0.1"
+      },
+      "sources": [],
+      "target": "src/contrib/golem_1.0.1.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; ; 2026-07-08 05:09:59 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -2793,7 +1892,7 @@
       "target": "src/contrib/gtable_0.3.6.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-08-12 20:22:02 UTC; unix",
+      "built": "R 4.6.0; ; 2026-08-12 20:25:20 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -2837,7 +1936,7 @@
       "target": "src/contrib/highr_0.12.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-08-12 20:21:52 UTC; unix",
+      "built": "R 4.6.0; ; 2026-08-12 20:25:05 UTC; unix",
       "directpkg": false,
       "license": "GPL",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -2916,7 +2015,7 @@
       "target": "src/contrib/htmltools_0.5.9.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:22:04 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:25:12 UTC; unix",
       "directpkg": false,
       "license": "GPL (>= 2)",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -2988,7 +2087,7 @@
       "target": "src/contrib/htmlwidgets_1.6.4.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-08-12 20:25:06 UTC; unix",
+      "built": "R 4.6.0; ; 2026-08-12 20:29:22 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -3060,7 +2159,7 @@
       "target": "src/contrib/httpuv_1.6.17.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:22:38 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:26:13 UTC; unix",
       "directpkg": false,
       "license": "GPL (>= 2) | file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -3146,7 +2245,114 @@
       "target": "src/contrib/httr_1.4.9.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-09-02 03:59:46 UTC; unix",
+      "built": "R 4.6.0; ; 2026-09-02 04:00:13 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/httr2",
+      "package": "httr2",
+      "version": "1.3.0",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["cli", "curl", "glue", "lifecycle", "magrittr", "openssl", "R6", "rlang", "vctrs", "withr"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.1"
+        },
+        {
+          "ref": "cli",
+          "type": "imports",
+          "package": "cli",
+          "op": ">=",
+          "version": "3.0.0"
+        },
+        {
+          "ref": "curl",
+          "type": "imports",
+          "package": "curl",
+          "op": ">=",
+          "version": "6.4.0"
+        },
+        {
+          "ref": "glue",
+          "type": "imports",
+          "package": "glue",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "lifecycle",
+          "type": "imports",
+          "package": "lifecycle",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "magrittr",
+          "type": "imports",
+          "package": "magrittr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "openssl",
+          "type": "imports",
+          "package": "openssl",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "R6",
+          "type": "imports",
+          "package": "R6",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": ">=",
+          "version": "1.3.0"
+        },
+        {
+          "ref": "vctrs",
+          "type": "imports",
+          "package": "vctrs",
+          "op": ">=",
+          "version": "0.6.3"
+        },
+        {
+          "ref": "withr",
+          "type": "imports",
+          "package": "withr",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/httr2",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.3.0"
+      },
+      "sources": [],
+      "target": "src/contrib/httr2_1.3.0.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; ; 2026-07-14 05:11:56 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -3204,7 +2410,7 @@
       "target": "src/contrib/isoband_0.3.0.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:21:53 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:25:11 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -3241,7 +2447,7 @@
       "target": "src/contrib/jquerylib_0.1.4.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-08-12 20:22:16 UTC; unix",
+      "built": "R 4.6.0; ; 2026-08-12 20:25:28 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -3278,7 +2484,7 @@
       "target": "src/contrib/jsonlite_2.0.0.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:21:31 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:24:37 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -3357,7 +2563,7 @@
       "target": "src/contrib/knitr_1.52.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-09-07 03:56:59 UTC; unix",
+      "built": "R 4.6.0; ; 2026-09-07 03:58:01 UTC; unix",
       "directpkg": false,
       "license": "GPL",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -3409,7 +2615,7 @@
       "target": "src/contrib/labeling_0.4.3.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-08-12 20:21:30 UTC; unix",
+      "built": "R 4.6.0; ; 2026-08-12 20:24:39 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE | Unlimited",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -3460,9 +2666,53 @@
       "target": "src/contrib/later_1.4.8.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:21:57 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:25:13 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/lazyeval",
+      "package": "lazyeval",
+      "version": "0.2.3",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["rlang"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.1.0"
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/lazyeval",
+        "RemotePkgPlatform": "x86_64-pc-linux-gnu",
+        "RemoteSha": "0.2.3"
+      },
+      "sources": [],
+      "target": "src/contrib/lazyeval_0.2.3.tar.gz",
+      "platform": "x86_64-pc-linux-gnu",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:25:09 UTC; unix",
+      "directpkg": false,
+      "license": "GPL-3",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
       "params": [],
       "install_args": [],
@@ -3511,12 +2761,236 @@
       "target": "src/contrib/lifecycle_1.0.5.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-08-12 20:21:53 UTC; unix",
+      "built": "R 4.6.0; ; 2026-08-12 20:25:06 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
       "params": [],
       "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/lintr",
+      "package": "lintr",
+      "version": "3.4.0",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["cli", "codetools", "digest", "glue", "knitr", "rex", "xfun", "xml2", "xmlparsedata"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.1.0"
+        },
+        {
+          "ref": "cli",
+          "type": "imports",
+          "package": "cli",
+          "op": ">=",
+          "version": "3.4.0"
+        },
+        {
+          "ref": "codetools",
+          "type": "imports",
+          "package": "codetools",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "digest",
+          "type": "imports",
+          "package": "digest",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "glue",
+          "type": "imports",
+          "package": "glue",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "knitr",
+          "type": "imports",
+          "package": "knitr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rex",
+          "type": "imports",
+          "package": "rex",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "xfun",
+          "type": "imports",
+          "package": "xfun",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "xml2",
+          "type": "imports",
+          "package": "xml2",
+          "op": ">=",
+          "version": "1.3.4"
+        },
+        {
+          "ref": "xmlparsedata",
+          "type": "imports",
+          "package": "xmlparsedata",
+          "op": ">=",
+          "version": "1.0.5"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/lintr",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "3.4.0"
+      },
+      "sources": [],
+      "target": "src/contrib/lintr_3.4.0.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; ; 2026-07-16 05:13:09 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/litedown",
+      "package": "litedown",
+      "version": "1.0",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["xfun"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.2.0"
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "xfun",
+          "type": "imports",
+          "package": "xfun",
+          "op": ">=",
+          "version": "0.62"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/litedown",
+        "RemotePkgPlatform": "x86_64-pc-linux-gnu",
+        "RemoteSha": "1.0"
+      },
+      "sources": [],
+      "target": "src/contrib/litedown_1.0.tar.gz",
+      "platform": "x86_64-pc-linux-gnu",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-11-03 04:40:21 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/lubridate",
+      "package": "lubridate",
+      "version": "1.9.5",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["generics", "timechange"],
+      "deps": [
+        {
+          "ref": "methods",
+          "type": "depends",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.2"
+        },
+        {
+          "ref": "generics",
+          "type": "imports",
+          "package": "generics",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "timechange",
+          "type": "imports",
+          "package": "timechange",
+          "op": ">=",
+          "version": "0.4.0"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/lubridate",
+        "RemotePkgPlatform": "x86_64-pc-linux-gnu",
+        "RemoteSha": "1.9.5"
+      },
+      "sources": [],
+      "target": "src/contrib/lubridate_1.9.5.tar.gz",
+      "platform": "x86_64-pc-linux-gnu",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:25:21 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs": "A system with zoneinfo data (e.g.\n        /usr/share/zoneinfo). On Windows the zoneinfo included with R\n        is used.",
       "sysreqs_packages": {}
     },
     {
@@ -3548,7 +3022,65 @@
       "target": "src/contrib/magrittr_2.0.5.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:21:29 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:24:40 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/markdown",
+      "package": "markdown",
+      "version": "2.1",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["xfun", "litedown"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.2.0"
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "xfun",
+          "type": "imports",
+          "package": "xfun",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "litedown",
+          "type": "imports",
+          "package": "litedown",
+          "op": ">=",
+          "version": "0.6"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/markdown",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "2.1"
+      },
+      "sources": [],
+      "target": "src/contrib/markdown_2.1.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; ; 2026-10-28 04:20:59 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -3592,7 +3124,7 @@
       "target": "src/contrib/memoise_2.0.1.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-08-12 20:21:58 UTC; unix",
+      "built": "R 4.6.0; ; 2026-08-12 20:25:23 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -3629,7 +3161,7 @@
       "target": "src/contrib/mime_0.13.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:21:34 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:24:54 UTC; unix",
       "directpkg": false,
       "license": "GPL",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -3640,7 +3172,7 @@
     {
       "ref": "installed::/usr/local/lib/R/site-library/openssl",
       "package": "openssl",
-      "version": "2.4.2",
+      "version": "3.0.0",
       "type": "installed",
       "direct": false,
       "binary": true,
@@ -3660,13 +3192,13 @@
         "RemoteType": "installed",
         "RemotePkgRef": "installed::/usr/local/lib/R/site-library/openssl",
         "RemotePkgPlatform": "x86_64-pc-linux-gnu",
-        "RemoteSha": "2.4.2"
+        "RemoteSha": "3.0.0"
       },
       "sources": [],
-      "target": "src/contrib/openssl_2.4.2.tar.gz",
+      "target": "src/contrib/openssl_3.0.0.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:21:57 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-12-08 03:29:41 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -3685,7 +3217,7 @@
     {
       "ref": "installed::/usr/local/lib/R/site-library/otel",
       "package": "otel",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "type": "installed",
       "direct": false,
       "binary": true,
@@ -3705,13 +3237,13 @@
         "RemoteType": "installed",
         "RemotePkgRef": "installed::/usr/local/lib/R/site-library/otel",
         "RemotePkgPlatform": "*",
-        "RemoteSha": "0.2.0"
+        "RemoteSha": "0.3.0"
       },
       "sources": [],
-      "target": "src/contrib/otel_0.2.0.tar.gz",
+      "target": "src/contrib/otel_0.3.0.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-08-12 20:21:45 UTC; unix",
+      "built": "R 4.6.0; ; 2026-11-08 04:13:43 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -3790,7 +3322,79 @@
       "target": "src/contrib/pillar_1.11.1.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-08-12 20:22:26 UTC; unix",
+      "built": "R 4.6.0; ; 2026-08-12 20:25:56 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/pkgbuild",
+      "package": "pkgbuild",
+      "version": "1.4.8",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["callr", "cli", "desc", "processx", "R6"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.5"
+        },
+        {
+          "ref": "callr",
+          "type": "imports",
+          "package": "callr",
+          "op": ">=",
+          "version": "3.2.0"
+        },
+        {
+          "ref": "cli",
+          "type": "imports",
+          "package": "cli",
+          "op": ">=",
+          "version": "3.4.0"
+        },
+        {
+          "ref": "desc",
+          "type": "imports",
+          "package": "desc",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "processx",
+          "type": "imports",
+          "package": "processx",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "R6",
+          "type": "imports",
+          "package": "R6",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/pkgbuild",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.4.8"
+      },
+      "sources": [],
+      "target": "src/contrib/pkgbuild_1.4.8.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; ; 2026-09-26 06:36:31 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -3827,7 +3431,392 @@
       "target": "src/contrib/pkgconfig_2.0.3.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-08-12 20:21:35 UTC; unix",
+      "built": "R 4.6.0; ; 2026-08-12 20:24:38 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/pkgload",
+      "package": "pkgload",
+      "version": "1.5.3",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["cli", "desc", "fs", "glue", "lifecycle", "pkgbuild", "processx", "rlang", "rprojroot"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.4.0"
+        },
+        {
+          "ref": "cli",
+          "type": "imports",
+          "package": "cli",
+          "op": ">=",
+          "version": "3.3.0"
+        },
+        {
+          "ref": "desc",
+          "type": "imports",
+          "package": "desc",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "fs",
+          "type": "imports",
+          "package": "fs",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "glue",
+          "type": "imports",
+          "package": "glue",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "lifecycle",
+          "type": "imports",
+          "package": "lifecycle",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "pkgbuild",
+          "type": "imports",
+          "package": "pkgbuild",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "processx",
+          "type": "imports",
+          "package": "processx",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": ">=",
+          "version": "1.1.1"
+        },
+        {
+          "ref": "rprojroot",
+          "type": "imports",
+          "package": "rprojroot",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/pkgload",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.5.3"
+      },
+      "sources": [],
+      "target": "src/contrib/pkgload_1.5.3.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; ; 2026-06-16 05:20:05 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/plotly",
+      "package": "plotly",
+      "version": "4.12.1",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["ggplot2", "scales", "httr", "jsonlite", "magrittr", "digest", "viridisLite", "base64enc", "htmltools", "htmlwidgets", "tidyr", "RColorBrewer", "dplyr", "vctrs", "tibble", "rlang", "crosstalk", "purrr", "data.table", "promises"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.5.0"
+        },
+        {
+          "ref": "ggplot2",
+          "type": "depends",
+          "package": "ggplot2",
+          "op": ">=",
+          "version": "3.0.0"
+        },
+        {
+          "ref": "tools",
+          "type": "imports",
+          "package": "tools",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "scales",
+          "type": "imports",
+          "package": "scales",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "httr",
+          "type": "imports",
+          "package": "httr",
+          "op": ">=",
+          "version": "1.3.0"
+        },
+        {
+          "ref": "jsonlite",
+          "type": "imports",
+          "package": "jsonlite",
+          "op": ">=",
+          "version": "1.6"
+        },
+        {
+          "ref": "magrittr",
+          "type": "imports",
+          "package": "magrittr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "digest",
+          "type": "imports",
+          "package": "digest",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "viridisLite",
+          "type": "imports",
+          "package": "viridisLite",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "base64enc",
+          "type": "imports",
+          "package": "base64enc",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "htmltools",
+          "type": "imports",
+          "package": "htmltools",
+          "op": ">=",
+          "version": "0.3.6"
+        },
+        {
+          "ref": "htmlwidgets",
+          "type": "imports",
+          "package": "htmlwidgets",
+          "op": ">=",
+          "version": "1.5.2.9001"
+        },
+        {
+          "ref": "tidyr",
+          "type": "imports",
+          "package": "tidyr",
+          "op": ">=",
+          "version": "1.0.0"
+        },
+        {
+          "ref": "RColorBrewer",
+          "type": "imports",
+          "package": "RColorBrewer",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "dplyr",
+          "type": "imports",
+          "package": "dplyr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "vctrs",
+          "type": "imports",
+          "package": "vctrs",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "tibble",
+          "type": "imports",
+          "package": "tibble",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": ">=",
+          "version": "1.0.0"
+        },
+        {
+          "ref": "crosstalk",
+          "type": "imports",
+          "package": "crosstalk",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "purrr",
+          "type": "imports",
+          "package": "purrr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "data.table",
+          "type": "imports",
+          "package": "data.table",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "promises",
+          "type": "imports",
+          "package": "promises",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/plotly",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "4.12.1"
+      },
+      "sources": [],
+      "target": "src/contrib/plotly_4.12.1.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; ; 2026-08-12 20:31:12 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/praise",
+      "package": "praise",
+      "version": "1.0.0",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/praise",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.0.0"
+      },
+      "sources": [],
+      "target": "src/contrib/praise_1.0.0.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; ; 2026-04-24 04:10:27 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/processx",
+      "package": "processx",
+      "version": "3.10.0",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["ps", "R6"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.4.0"
+        },
+        {
+          "ref": "ps",
+          "type": "imports",
+          "package": "ps",
+          "op": ">=",
+          "version": "1.9.3"
+        },
+        {
+          "ref": "R6",
+          "type": "imports",
+          "package": "R6",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/processx",
+        "RemotePkgPlatform": "x86_64-pc-linux-gnu",
+        "RemoteSha": "3.10.0"
+      },
+      "sources": [],
+      "target": "src/contrib/processx_3.10.0.tar.gz",
+      "platform": "x86_64-pc-linux-gnu",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-11-20 03:55:14 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -3913,7 +3902,51 @@
       "target": "src/contrib/promises_1.5.0.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-08-12 20:22:20 UTC; unix",
+      "built": "R 4.6.0; ; 2026-08-12 20:25:46 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/ps",
+      "package": "ps",
+      "version": "1.9.3",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.4"
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/ps",
+        "RemotePkgPlatform": "x86_64-pc-linux-gnu",
+        "RemoteSha": "1.9.3"
+      },
+      "sources": [],
+      "target": "src/contrib/ps_1.9.3.tar.gz",
+      "platform": "x86_64-pc-linux-gnu",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:24:39 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -3985,9 +4018,255 @@
       "target": "src/contrib/purrr_1.2.2.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:22:27 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:25:58 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/R.cache",
+      "package": "R.cache",
+      "version": "0.17.0",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["R.methodsS3", "R.oo", "R.utils", "digest"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "2.14.0"
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "R.methodsS3",
+          "type": "imports",
+          "package": "R.methodsS3",
+          "op": ">=",
+          "version": "1.8.1"
+        },
+        {
+          "ref": "R.oo",
+          "type": "imports",
+          "package": "R.oo",
+          "op": ">=",
+          "version": "1.24.0"
+        },
+        {
+          "ref": "R.utils",
+          "type": "imports",
+          "package": "R.utils",
+          "op": ">=",
+          "version": "2.10.1"
+        },
+        {
+          "ref": "digest",
+          "type": "imports",
+          "package": "digest",
+          "op": ">=",
+          "version": "0.6.13"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/R.cache",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "0.17.0"
+      },
+      "sources": [],
+      "target": "src/contrib/R.cache_0.17.0.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; ; 2026-04-25 00:46:07 UTC; unix",
+      "directpkg": false,
+      "license": "LGPL (>= 2.1)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/R.methodsS3",
+      "package": "R.methodsS3",
+      "version": "1.8.2",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "2.13.0"
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/R.methodsS3",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.8.2"
+      },
+      "sources": [],
+      "target": "src/contrib/R.methodsS3_1.8.2.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; ; 2026-04-24 04:10:01 UTC; unix",
+      "directpkg": false,
+      "license": "LGPL (>= 2.1)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/R.oo",
+      "package": "R.oo",
+      "version": "1.27.1",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["R.methodsS3"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "2.13.0"
+        },
+        {
+          "ref": "R.methodsS3",
+          "type": "depends",
+          "package": "R.methodsS3",
+          "op": ">=",
+          "version": "1.8.2"
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/R.oo",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.27.1"
+      },
+      "sources": [],
+      "target": "src/contrib/R.oo_1.27.1.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; ; 2026-04-24 04:10:14 UTC; unix",
+      "directpkg": false,
+      "license": "LGPL (>= 2.1)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/R.utils",
+      "package": "R.utils",
+      "version": "2.13.0",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["R.oo", "R.methodsS3"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "2.14.0"
+        },
+        {
+          "ref": "R.oo",
+          "type": "depends",
+          "package": "R.oo",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "tools",
+          "type": "imports",
+          "package": "tools",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "R.methodsS3",
+          "type": "imports",
+          "package": "R.methodsS3",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/R.utils",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "2.13.0"
+      },
+      "sources": [],
+      "target": "src/contrib/R.utils_2.13.0.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; ; 2026-04-24 04:10:48 UTC; unix",
+      "directpkg": false,
+      "license": "LGPL (>= 2.1)",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
       "params": [],
       "install_args": [],
@@ -4022,7 +4301,7 @@
       "target": "src/contrib/R6_2.6.1.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-08-12 20:21:31 UTC; unix",
+      "built": "R 4.6.0; ; 2026-08-12 20:24:38 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -4059,7 +4338,7 @@
       "target": "src/contrib/rappdirs_0.3.4.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:21:35 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:24:37 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -4096,7 +4375,7 @@
       "target": "src/contrib/RColorBrewer_1.1-3.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-08-12 20:21:34 UTC; unix",
+      "built": "R 4.6.0; ; 2026-08-12 20:24:37 UTC; unix",
       "directpkg": false,
       "license": "Apache License 2.0",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -4147,9 +4426,46 @@
       "target": "src/contrib/Rcpp_1.1.2.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:21:31 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:24:40 UTC; unix",
       "directpkg": false,
       "license": "GPL (>= 2)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/rex",
+      "package": "rex",
+      "version": "1.2.2",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["withr"],
+      "deps": [
+        {
+          "ref": "withr",
+          "type": "imports",
+          "package": "withr",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/rex",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.2.2"
+      },
+      "sources": [],
+      "target": "src/contrib/rex_1.2.2.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; ; 2026-04-25 01:47:01 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
       "params": [],
       "install_args": [],
@@ -4191,7 +4507,7 @@
       "target": "src/contrib/rlang_1.3.0.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:21:29 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:24:39 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -4319,7 +4635,7 @@
       "target": "src/contrib/rmarkdown_2.32.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-09-02 04:00:02 UTC; unix",
+      "built": "R 4.6.0; ; 2026-09-02 04:01:02 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -4336,9 +4652,9 @@
       ]
     },
     {
-      "ref": "installed::/usr/local/lib/R/site-library/S7",
-      "package": "S7",
-      "version": "0.2.2",
+      "ref": "installed::/usr/local/lib/R/site-library/rprojroot",
+      "package": "rprojroot",
+      "version": "2.1.1",
       "type": "installed",
       "direct": false,
       "binary": true,
@@ -4349,7 +4665,51 @@
           "type": "depends",
           "package": "R",
           "op": ">=",
-          "version": "3.5.0"
+          "version": "3.0.0"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/rprojroot",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "2.1.1"
+      },
+      "sources": [],
+      "target": "src/contrib/rprojroot_2.1.1.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; ; 2026-04-24 04:10:28 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/S7",
+      "package": "S7",
+      "version": "1.0.1",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.2.0"
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
         },
         {
           "ref": "utils",
@@ -4365,13 +4725,13 @@
         "RemoteType": "installed",
         "RemotePkgRef": "installed::/usr/local/lib/R/site-library/S7",
         "RemotePkgPlatform": "x86_64-pc-linux-gnu",
-        "RemoteSha": "0.2.2"
+        "RemoteSha": "1.0.1"
       },
       "sources": [],
-      "target": "src/contrib/S7_0.2.2.tar.gz",
+      "target": "src/contrib/S7_1.0.1.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:21:35 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-12-05 03:32:54 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -4382,11 +4742,11 @@
     {
       "ref": "installed::/usr/local/lib/R/site-library/sass",
       "package": "sass",
-      "version": "0.4.10",
+      "version": "0.5.0",
       "type": "installed",
       "direct": false,
       "binary": true,
-      "dependencies": ["fs", "rlang", "htmltools", "R6", "rappdirs"],
+      "dependencies": ["fs", "htmltools", "R6", "rappdirs", "rlang"],
       "deps": [
         {
           "ref": "fs",
@@ -4394,13 +4754,6 @@
           "package": "fs",
           "op": ">=",
           "version": "1.2.4"
-        },
-        {
-          "ref": "rlang",
-          "type": "imports",
-          "package": "rlang",
-          "op": ">=",
-          "version": "0.4.10"
         },
         {
           "ref": "htmltools",
@@ -4422,6 +4775,13 @@
           "package": "rappdirs",
           "op": "",
           "version": ""
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": ">=",
+          "version": "0.4.10"
         }
       ],
       "vignettes": false,
@@ -4430,13 +4790,13 @@
         "RemoteType": "installed",
         "RemotePkgRef": "installed::/usr/local/lib/R/site-library/sass",
         "RemotePkgPlatform": "x86_64-pc-linux-gnu",
-        "RemoteSha": "0.4.10"
+        "RemoteSha": "0.5.0"
       },
       "sources": [],
-      "target": "src/contrib/sass_0.4.10.tar.gz",
+      "target": "src/contrib/sass_0.5.0.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:22:23 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-11-21 05:01:04 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -4544,7 +4904,7 @@
       "target": "src/contrib/scales_1.4.0.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-08-12 20:22:07 UTC; unix",
+      "built": "R 4.6.0; ; 2026-08-12 20:25:26 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -4555,11 +4915,11 @@
     {
       "ref": "installed::/usr/local/lib/R/site-library/shiny",
       "package": "shiny",
-      "version": "1.14.0",
+      "version": "1.16.0",
       "type": "installed",
       "direct": false,
       "binary": true,
-      "dependencies": ["bslib", "cachem", "cli", "commonmark", "fastmap", "fontawesome", "glue", "htmltools", "httpuv", "jsonlite", "later", "lifecycle", "mime", "otel", "promises", "R6", "rlang", "sourcetools", "withr", "xtable"],
+      "dependencies": ["bslib", "cachem", "cli", "commonmark", "fastmap", "fontawesome", "glue", "htmltools", "httpuv", "jsonlite", "later", "lifecycle", "mime", "otel", "promises", "R6", "rlang", "sourcetools", "watcher", "withr", "xtable"],
       "deps": [
         {
           "ref": "methods",
@@ -4573,7 +4933,7 @@
           "type": "depends",
           "package": "R",
           "op": ">=",
-          "version": "3.1.2"
+          "version": "3.2.0"
         },
         {
           "ref": "bslib",
@@ -4723,6 +5083,13 @@
           "version": ""
         },
         {
+          "ref": "watcher",
+          "type": "imports",
+          "package": "watcher",
+          "op": ">=",
+          "version": "0.2.0"
+        },
+        {
           "ref": "withr",
           "type": "imports",
           "package": "withr",
@@ -4743,13 +5110,71 @@
         "RemoteType": "installed",
         "RemotePkgRef": "installed::/usr/local/lib/R/site-library/shiny",
         "RemotePkgPlatform": "*",
-        "RemoteSha": "1.14.0"
+        "RemoteSha": "1.16.0"
       },
       "sources": [],
-      "target": "src/contrib/shiny_1.14.0.tar.gz",
+      "target": "src/contrib/shiny_1.16.0.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-08-12 20:24:30 UTC; unix",
+      "built": "R 4.6.0; ; 2026-12-11 03:32:16 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/shinyjs",
+      "package": "shinyjs",
+      "version": "2.1.1",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["digest", "jsonlite", "shiny"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.1.0"
+        },
+        {
+          "ref": "digest",
+          "type": "imports",
+          "package": "digest",
+          "op": ">=",
+          "version": "0.6.8"
+        },
+        {
+          "ref": "jsonlite",
+          "type": "imports",
+          "package": "jsonlite",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "shiny",
+          "type": "imports",
+          "package": "shiny",
+          "op": ">=",
+          "version": "1.0.0"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/shinyjs",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "2.1.1"
+      },
+      "sources": [],
+      "target": "src/contrib/shinyjs_2.1.1.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; ; 2026-08-12 20:29:54 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -4786,7 +5211,7 @@
       "target": "src/contrib/sourcetools_0.1.7-2.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:21:35 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:24:43 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -4844,7 +5269,7 @@
       "target": "src/contrib/stringi_1.8.9.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:21:43 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:24:48 UTC; unix",
       "directpkg": false,
       "license": "file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -4938,7 +5363,107 @@
       "target": "src/contrib/stringr_1.6.0.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-08-12 20:22:54 UTC; unix",
+      "built": "R 4.6.0; ; 2026-08-12 20:26:00 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/styler",
+      "package": "styler",
+      "version": "1.11.0",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["cli", "magrittr", "purrr", "R.cache", "rlang", "rprojroot", "vctrs", "withr"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.0.0"
+        },
+        {
+          "ref": "cli",
+          "type": "imports",
+          "package": "cli",
+          "op": ">=",
+          "version": "3.1.1"
+        },
+        {
+          "ref": "magrittr",
+          "type": "imports",
+          "package": "magrittr",
+          "op": ">=",
+          "version": "2.0.0"
+        },
+        {
+          "ref": "purrr",
+          "type": "imports",
+          "package": "purrr",
+          "op": ">=",
+          "version": "1.0.2"
+        },
+        {
+          "ref": "R.cache",
+          "type": "imports",
+          "package": "R.cache",
+          "op": ">=",
+          "version": "0.15.0"
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": ">=",
+          "version": "1.0.0"
+        },
+        {
+          "ref": "rprojroot",
+          "type": "imports",
+          "package": "rprojroot",
+          "op": ">=",
+          "version": "1.1"
+        },
+        {
+          "ref": "tools",
+          "type": "imports",
+          "package": "tools",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "vctrs",
+          "type": "imports",
+          "package": "vctrs",
+          "op": ">=",
+          "version": "0.4.1"
+        },
+        {
+          "ref": "withr",
+          "type": "imports",
+          "package": "withr",
+          "op": ">=",
+          "version": "2.3.0"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/styler",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.11.0"
+      },
+      "sources": [],
+      "target": "src/contrib/styler_1.11.0.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; ; 2026-09-26 06:37:11 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -4967,7 +5492,170 @@
       "target": "src/contrib/sys_3.4.3.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:21:30 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:24:43 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/testthat",
+      "package": "testthat",
+      "version": "3.3.2",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["brio", "callr", "cli", "desc", "evaluate", "jsonlite", "lifecycle", "magrittr", "pkgload", "praise", "processx", "ps", "R6", "rlang", "waldo", "withr"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.1.0"
+        },
+        {
+          "ref": "brio",
+          "type": "imports",
+          "package": "brio",
+          "op": ">=",
+          "version": "1.1.5"
+        },
+        {
+          "ref": "callr",
+          "type": "imports",
+          "package": "callr",
+          "op": ">=",
+          "version": "3.7.6"
+        },
+        {
+          "ref": "cli",
+          "type": "imports",
+          "package": "cli",
+          "op": ">=",
+          "version": "3.6.5"
+        },
+        {
+          "ref": "desc",
+          "type": "imports",
+          "package": "desc",
+          "op": ">=",
+          "version": "1.4.3"
+        },
+        {
+          "ref": "evaluate",
+          "type": "imports",
+          "package": "evaluate",
+          "op": ">=",
+          "version": "1.0.4"
+        },
+        {
+          "ref": "jsonlite",
+          "type": "imports",
+          "package": "jsonlite",
+          "op": ">=",
+          "version": "2.0.0"
+        },
+        {
+          "ref": "lifecycle",
+          "type": "imports",
+          "package": "lifecycle",
+          "op": ">=",
+          "version": "1.0.4"
+        },
+        {
+          "ref": "magrittr",
+          "type": "imports",
+          "package": "magrittr",
+          "op": ">=",
+          "version": "2.0.3"
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "pkgload",
+          "type": "imports",
+          "package": "pkgload",
+          "op": ">=",
+          "version": "1.4.0"
+        },
+        {
+          "ref": "praise",
+          "type": "imports",
+          "package": "praise",
+          "op": ">=",
+          "version": "1.0.0"
+        },
+        {
+          "ref": "processx",
+          "type": "imports",
+          "package": "processx",
+          "op": ">=",
+          "version": "3.8.6"
+        },
+        {
+          "ref": "ps",
+          "type": "imports",
+          "package": "ps",
+          "op": ">=",
+          "version": "1.9.1"
+        },
+        {
+          "ref": "R6",
+          "type": "imports",
+          "package": "R6",
+          "op": ">=",
+          "version": "2.6.1"
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": ">=",
+          "version": "1.1.6"
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "waldo",
+          "type": "imports",
+          "package": "waldo",
+          "op": ">=",
+          "version": "0.6.2"
+        },
+        {
+          "ref": "withr",
+          "type": "imports",
+          "package": "withr",
+          "op": ">=",
+          "version": "3.0.2"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/testthat",
+        "RemotePkgPlatform": "x86_64-pc-linux-gnu",
+        "RemoteSha": "3.3.2"
+      },
+      "sources": [],
+      "target": "src/contrib/testthat_3.3.2.tar.gz",
+      "platform": "x86_64-pc-linux-gnu",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-04-24 04:16:13 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -5067,7 +5755,7 @@
       "target": "src/contrib/tibble_3.3.1.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:22:38 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-23 06:07:13 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -5188,7 +5876,7 @@
       "target": "src/contrib/tidyr_1.3.2.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:23:24 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-10-29 06:40:06 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -5267,7 +5955,7 @@
       "target": "src/contrib/tidyselect_1.2.1.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-08-12 20:22:29 UTC; unix",
+      "built": "R 4.6.0; ; 2026-08-12 20:25:58 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -5276,9 +5964,47 @@
       "sysreqs_packages": {}
     },
     {
+      "ref": "installed::/usr/local/lib/R/site-library/timechange",
+      "package": "timechange",
+      "version": "0.4.0",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.3"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/timechange",
+        "RemotePkgPlatform": "x86_64-pc-linux-gnu",
+        "RemoteSha": "0.4.0"
+      },
+      "sources": [],
+      "target": "src/contrib/timechange_0.4.0.tar.gz",
+      "platform": "x86_64-pc-linux-gnu",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:24:53 UTC; unix",
+      "directpkg": false,
+      "license": "GPL (>= 3)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs": "A system with zoneinfo data (e.g.\n        /usr/share/zoneinfo). On Windows the zoneinfo included with R\n        is used.",
+      "sysreqs_packages": {}
+    },
+    {
       "ref": "installed::/usr/local/lib/R/site-library/tinytex",
       "package": "tinytex",
-      "version": "0.61",
+      "version": "0.62",
       "type": "installed",
       "direct": false,
       "binary": true,
@@ -5298,13 +6024,13 @@
         "RemoteType": "installed",
         "RemotePkgRef": "installed::/usr/local/lib/R/site-library/tinytex",
         "RemotePkgPlatform": "*",
-        "RemoteSha": "0.61"
+        "RemoteSha": "0.62"
       },
       "sources": [],
-      "target": "src/contrib/tinytex_0.61.tar.gz",
+      "target": "src/contrib/tinytex_0.62.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-09-18 04:03:45 UTC; unix",
+      "built": "R 4.6.0; ; 2026-11-26 04:25:14 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -5341,7 +6067,7 @@
       "target": "src/contrib/utf8_1.2.6.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:21:36 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:24:48 UTC; unix",
       "directpkg": false,
       "license": "Apache License (== 2.0) | file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -5352,7 +6078,7 @@
     {
       "ref": "installed::/usr/local/lib/R/site-library/vctrs",
       "package": "vctrs",
-      "version": "0.7.3",
+      "version": "0.7.4",
       "type": "installed",
       "direct": false,
       "binary": true,
@@ -5391,7 +6117,7 @@
           "type": "imports",
           "package": "rlang",
           "op": ">=",
-          "version": "1.1.7"
+          "version": "1.3.0"
         }
       ],
       "vignettes": false,
@@ -5400,13 +6126,13 @@
         "RemoteType": "installed",
         "RemotePkgRef": "installed::/usr/local/lib/R/site-library/vctrs",
         "RemotePkgPlatform": "x86_64-pc-linux-gnu",
-        "RemoteSha": "0.7.3"
+        "RemoteSha": "0.7.4"
       },
       "sources": [],
-      "target": "src/contrib/vctrs_0.7.3.tar.gz",
+      "target": "src/contrib/vctrs_0.7.4.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:22:02 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-12-11 03:28:31 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -5443,12 +6169,143 @@
       "target": "src/contrib/viridisLite_0.4.3.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-08-12 20:21:36 UTC; unix",
+      "built": "R 4.6.0; ; 2026-08-12 20:24:48 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
       "params": [],
       "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/waldo",
+      "package": "waldo",
+      "version": "0.6.2",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["cli", "diffobj", "glue", "rlang"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.0"
+        },
+        {
+          "ref": "cli",
+          "type": "imports",
+          "package": "cli",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "diffobj",
+          "type": "imports",
+          "package": "diffobj",
+          "op": ">=",
+          "version": "0.3.4"
+        },
+        {
+          "ref": "glue",
+          "type": "imports",
+          "package": "glue",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": ">=",
+          "version": "1.1.0"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/waldo",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "0.6.2"
+      },
+      "sources": [],
+      "target": "src/contrib/waldo_0.6.2.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; ; 2026-04-24 04:11:27 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/watcher",
+      "package": "watcher",
+      "version": "0.2.3",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["later", "R6", "rlang"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.5"
+        },
+        {
+          "ref": "later",
+          "type": "imports",
+          "package": "later",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "R6",
+          "type": "imports",
+          "package": "R6",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/watcher",
+        "RemotePkgPlatform": "x86_64-pc-linux-gnu",
+        "RemoteSha": "0.2.3"
+      },
+      "sources": [],
+      "target": "src/contrib/watcher_0.2.3.tar.gz",
+      "platform": "x86_64-pc-linux-gnu",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-12-04 03:51:25 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs": "'libfswatch' (optional, bundled copy compiled\n        otherwise)",
       "sysreqs_packages": {}
     },
     {
@@ -5494,7 +6351,7 @@
       "target": "src/contrib/withr_3.0.3.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-08-12 20:21:40 UTC; unix",
+      "built": "R 4.6.0; ; 2026-08-12 20:24:48 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -5505,7 +6362,7 @@
     {
       "ref": "installed::/usr/local/lib/R/site-library/xfun",
       "package": "xfun",
-      "version": "0.62",
+      "version": "0.63",
       "type": "installed",
       "direct": false,
       "binary": true,
@@ -5517,27 +6374,6 @@
           "package": "R",
           "op": ">=",
           "version": "3.2.0"
-        },
-        {
-          "ref": "grDevices",
-          "type": "imports",
-          "package": "grDevices",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "stats",
-          "type": "imports",
-          "package": "stats",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "tools",
-          "type": "imports",
-          "package": "tools",
-          "op": "",
-          "version": ""
         }
       ],
       "vignettes": false,
@@ -5546,13 +6382,116 @@
         "RemoteType": "installed",
         "RemotePkgRef": "installed::/usr/local/lib/R/site-library/xfun",
         "RemotePkgPlatform": "x86_64-pc-linux-gnu",
-        "RemoteSha": "0.62"
+        "RemoteSha": "0.63"
       },
       "sources": [],
-      "target": "src/contrib/xfun_0.62.tar.gz",
+      "target": "src/contrib/xfun_0.63.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-10-17 04:51:47 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-12-01 16:19:34 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/xml2",
+      "package": "xml2",
+      "version": "1.6.0",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["cli", "rlang"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.6.0"
+        },
+        {
+          "ref": "cli",
+          "type": "imports",
+          "package": "cli",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": ">=",
+          "version": "1.1.0"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/xml2",
+        "RemotePkgPlatform": "x86_64-pc-linux-gnu",
+        "RemoteSha": "1.6.0"
+      },
+      "sources": [],
+      "target": "src/contrib/xml2_1.6.0.tar.gz",
+      "platform": "x86_64-pc-linux-gnu",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:25:11 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs": "libxml2: libxml2-dev (deb), libxml2-devel (rpm)",
+      "sysreqs_packages": [
+        {
+          "sysreq": "libxml2",
+          "packages": ["libxml2-dev"],
+          "pre_install": {},
+          "post_install": {}
+        }
+      ]
+    },
+    {
+      "ref": "installed::/usr/local/lib/R/site-library/xmlparsedata",
+      "package": "xmlparsedata",
+      "version": "1.0.5",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.0.0"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/usr/local/lib/R/site-library/xmlparsedata",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.0.5"
+      },
+      "sources": [],
+      "target": "src/contrib/xmlparsedata_1.0.5.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.6.0",
+      "built": "R 4.6.0; ; 2026-04-25 02:05:10 UTC; unix",
       "directpkg": false,
       "license": "MIT + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -5610,7 +6549,7 @@
       "target": "src/contrib/xtable_1.8-8.tar.gz",
       "platform": "*",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; ; 2026-08-12 20:21:42 UTC; unix",
+      "built": "R 4.6.0; ; 2026-08-12 20:24:49 UTC; unix",
       "directpkg": false,
       "license": "GPL (>= 2)",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -5639,7 +6578,7 @@
       "target": "src/contrib/yaml_2.3.12.tar.gz",
       "platform": "x86_64-pc-linux-gnu",
       "rversion": "R 4.6.0",
-      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:21:42 UTC; unix",
+      "built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-08-12 20:24:48 UTC; unix",
       "directpkg": false,
       "license": "BSD_3_clause + file LICENSE",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -5675,8 +6614,8 @@
       "sources": [],
       "target": "src/contrib/codetools_0.2-20.tar.gz",
       "platform": "*",
-      "rversion": "R 4.6.1",
-      "built": "R 4.6.1; ; 2026-10-15 15:55:28 UTC; unix",
+      "rversion": "R 4.6.2",
+      "built": "R 4.6.2; ; 2026-11-13 10:28:22 UTC; unix",
       "directpkg": false,
       "license": "GPL",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
@@ -5689,11 +6628,11 @@
   "sysreqs": {
     "os": "linux",
     "distribution": "ubuntu",
-    "version": "24.04",
+    "version": "26.04",
     "url": null,
     "pre_install": ["apt-get -y update"],
-    "install_scripts": ["apt-get -y install libcurl4-openssl-dev libssl-dev cmake make libuv1-dev zlib1g-dev pandoc libicu-dev"],
+    "install_scripts": ["apt-get -y install libcurl4-openssl-dev libssl-dev cmake make libuv1-dev zlib1g-dev pandoc libicu-dev libxml2-dev"],
     "post_install": {},
-    "packages": ["libcurl4-openssl-dev", "libssl-dev", "cmake", "make", "libuv1-dev", "zlib1g-dev", "pandoc", "libicu-dev"]
+    "packages": ["libcurl4-openssl-dev", "libssl-dev", "cmake", "make", "libuv1-dev", "zlib1g-dev", "pandoc", "libicu-dev", "libxml2-dev"]
   }
 }
