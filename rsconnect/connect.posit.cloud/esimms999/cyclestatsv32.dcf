@@ -11,3 +11,4 @@ url: https://connect.posit.cloud/esimms999/content/01a272cd-fd56-9964-fa00-81308
 version: 1
 asMultiple: FALSE
 asStatic: FALSE
+ignoredFiles: .Renviron
