@@ -37,4 +37,4 @@ Config/golem_name: cyclestatsv3
 Config/golem_version_dev: 3.00
 Language: en-US
 URL: https://esimms999.github.io/cyclestatsv3/
-Config/roxygen2/version: 8.1.0
+Config/roxygen2/version: 8.1.2
