@@ -22,6 +22,10 @@ RUN Rscript -e 'install.packages("pak", repos = sprintf( \
 COPY pkg.lock /build/cyclestatsv3/pkg.lock
 RUN Rscript -e 'pak::lockfile_install("/build/cyclestatsv3/pkg.lock")'
 
+# Fail early (with a readable error) if any dependency can't be loaded,
+# e.g. because of a missing system library.
+RUN Rscript -e 'for (p in c("bsicons","bslib","dplyr","DT","ggplot2","golem","markdown","plotly","shiny","shinyjs")) { cat("Loading", p, "\n"); loadNamespace(p) }'
+
 # Copy full source and install the package (dependencies are already installed)
 COPY . /build/cyclestatsv3
 RUN R CMD INSTALL --no-deps /build/cyclestatsv3
