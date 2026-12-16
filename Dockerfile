@@ -18,7 +18,10 @@ RUN Rscript -e 'install.packages("pak", repos = sprintf( \
 # Cache dependency installation separately from app source.
 # Only pkg.lock is copied here so this layer is reused when
 # only the app code changes (not its dependencies).
-# Refresh the lockfile with: pak::lockfile_create("deps::.", dependencies = TRUE)
+# Refresh the lockfile with an EMPTY library, otherwise pak records locally
+# installed packages ("installed::<path>") that don't exist in the container:
+#   pak::lockfile_create("deps::.", dependencies = TRUE,
+#                        lib = file.path(tempdir(), "emptylib"))
 COPY pkg.lock /build/cyclestatsv3/pkg.lock
 RUN Rscript -e 'pak::lockfile_install("/build/cyclestatsv3/pkg.lock")'
 
