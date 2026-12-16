@@ -1,4 +1,6 @@
-FROM rocker/r-ver:4.6.0
+# Keep the R version and Ubuntu release in line with pkg.lock
+# (see "r_version" and "os" at the top of that file).
+FROM rocker/r-ver:4.6.2
 
 # System libraries required by R package dependencies
 RUN apt-get update && apt-get install -y --no-install-recommends \
@@ -8,25 +10,21 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     libuv1 \
     && rm -rf /var/lib/apt/lists/*
 
-# Use Posit Package Manager for pre-built Linux binaries (faster installs)
-RUN echo 'options(repos = c(CRAN = "https://packagemanager.posit.co/cran/__linux__/noble/latest"))' \
-    >> /usr/local/lib/R/etc/Rprofile.site
-
-# Install remotes and fs (required by golem::favicon())
-RUN Rscript -e "install.packages(c('remotes', 'fs'))"
+# Install pak, which installs the exact package versions recorded in pkg.lock
+RUN Rscript -e 'install.packages("pak", repos = sprintf( \
+      "https://r-lib.github.io/p/pak/stable/%s/%s/%s", \
+      .Platform$pkgType, R.Version()$os, R.Version()$arch))'
 
 # Cache dependency installation separately from app source.
-# Only DESCRIPTION is copied here so this layer is reused when
+# Only pkg.lock is copied here so this layer is reused when
 # only the app code changes (not its dependencies).
-COPY DESCRIPTION /build/cyclestatsv3/DESCRIPTION
-RUN Rscript -e "remotes::install_deps( \
-      '/build/cyclestatsv3', \
-      dependencies = c('Depends', 'Imports', 'LinkingTo') \
-    )"
+# Refresh the lockfile with: pak::lockfile_create("deps::.", dependencies = TRUE)
+COPY pkg.lock /build/cyclestatsv3/pkg.lock
+RUN Rscript -e 'pak::lockfile_install("/build/cyclestatsv3/pkg.lock")'
 
-# Copy full source and install the package
+# Copy full source and install the package (dependencies are already installed)
 COPY . /build/cyclestatsv3
-RUN R CMD INSTALL /build/cyclestatsv3
+RUN R CMD INSTALL --no-deps /build/cyclestatsv3
 
 EXPOSE 3838
 

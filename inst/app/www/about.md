@@ -10,4 +10,4 @@
 
 ![](www/cyclestats_QR.png)
 
-V3.00
+V3.01
